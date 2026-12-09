@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+boto3
+sentence-transformers
+psycopg2-binary
+pgvector
+python-dotenv
+python-multipart
+google-genai
+numpy
